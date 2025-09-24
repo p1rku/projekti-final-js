@@ -13,15 +13,22 @@
 <body>
 <nav class="navbar navbar-expand-lg">
   <div class="container-fluid">
-    <div class="d-flex align-items-center justify-content-center w-100" style="gap: 24px;">
-      <a class="navbar-brand wmdb-logo" href="home.html">WMDb</a>
-      <ul class="navbar-nav flex-row" style="gap: 16px;">
+    <a class="navbar-brand wmdb-logo" href="home.html">WMDb</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbarCollapse" aria-controls="mainNavbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="mainNavbarCollapse">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0 d-flex align-items-center" style="gap:12px;">
         <li class="nav-item">
           <a class="btn nav-btn nav-link px-4 py-2" aria-current="page" href="home.html">Home</a>
         </li>
       </ul>
-      <form class="mx-4 w-100" id="navbarSearchForm" autocomplete="off" style="max-width:600px;">
-        <div class="input-group">
+
+      <form class="d-flex mx-lg-4 my-2 my-lg-0" id="navbarSearchForm" autocomplete="off" style="max-width:600px; width:100%;">
+        <div class="input-group w-100">
           <button class="btn btn-light dropdown-toggle searchbar-category" type="button" id="searchCategoryDropdown" data-bs-toggle="dropdown" aria-expanded="false">
             All
           </button>
@@ -35,32 +42,32 @@
           <button class="btn btn-light searchbar-btn" type="submit">Search</button>
         </div>
       </form>
-      <div class="dropdown ms-2" id="langDropdownContainer">
-        <button class="btn nav-btn dropdown-toggle px-4 py-2" type="button" id="langDropdownBtn">
-          EN
-        </button>
-        <div class="dropdown-menu dropdown-menu-dark" id="langDropdownMenu" style="display: none; min-width: 260px;">
-          <div class="px-3 pt-2 pb-1 text-uppercase" style="font-size: 0.85rem; color: #bbb; font-weight: bold;">Fully Supported</div>
-          <button class="dropdown-item d-flex align-items-center" type="button" data-lang="en" style="font-weight: bold;">
-            <span style="color: #f5c518; font-size: 1.2em; margin-right: 8px;">&#9679;</span>
-            English (United States)
-          </button>
 
-  <!-- populate script removed from here (moved to end of file) -->
-          <div class="px-3 pt-2 pb-1 text-uppercase" style="font-size: 0.85rem; color: #bbb; font-weight: bold; border-top: 1px solid #333;">Partially Supported
-            <span title="Some features may not be available" style="margin-left: 5px; cursor: pointer;">&#x3f;</span>
+      <div class="d-flex align-items-center ms-2" style="gap:10px;">
+        <div class="dropdown" id="langDropdownContainer">
+          <button class="btn nav-btn dropdown-toggle px-3 py-2" type="button" id="langDropdownBtn" data-bs-toggle="dropdown" aria-expanded="false">EN</button>
+          <div class="dropdown-menu dropdown-menu-dark" id="langDropdownMenu" style="min-width:260px;">
+            <div class="px-3 pt-2 pb-1 text-uppercase" style="font-size: 0.85rem; color: #bbb; font-weight: bold;">Fully Supported</div>
+            <button class="dropdown-item d-flex align-items-center" type="button" data-lang="en" style="font-weight: bold;">
+              <span style="color: #f5c518; font-size: 1.2em; margin-right: 8px;">&#9679;</span>
+              English (United States)
+            </button>
+            <!-- populate script removed from here (moved to end of file) -->
+            <div class="px-3 pt-2 pb-1 text-uppercase" style="font-size: 0.85rem; color: #bbb; font-weight: bold; border-top: 1px solid #333;">Partially Supported
+              <span title="Some features may not be available" style="margin-left: 5px; cursor: pointer;">&#x3f;</span>
+            </div>
+            <button class="dropdown-item" type="button" data-lang="fr-CA">Français (Canada)</button>
+            <button class="dropdown-item" type="button" data-lang="fr-FR">Français (France)</button>
+            <button class="dropdown-item" type="button" data-lang="de">Deutsch (Deutschland)</button>
+            <button class="dropdown-item" type="button" data-lang="hi">हिंदी (भारत)</button>
+            <button class="dropdown-item" type="button" data-lang="it">Italiano (Italia)</button>
+            <button class="dropdown-item" type="button" data-lang="pt-BR">Português (Brasil)</button>
+            <button class="dropdown-item" type="button" data-lang="es-ES">Español (España)</button>
+            <button class="dropdown-item" type="button" data-lang="es-MX">Español (México)</button>
           </div>
-          <button class="dropdown-item" type="button" data-lang="fr-CA">Français (Canada)</button>
-          <button class="dropdown-item" type="button" data-lang="fr-FR">Français (France)</button>
-          <button class="dropdown-item" type="button" data-lang="de">Deutsch (Deutschland)</button>
-          <button class="dropdown-item" type="button" data-lang="hi">हिंदी (भारत)</button>
-          <button class="dropdown-item" type="button" data-lang="it">Italiano (Italia)</button>
-          <button class="dropdown-item" type="button" data-lang="pt-BR">Português (Brasil)</button>
-          <button class="dropdown-item" type="button" data-lang="es-ES">Español (España)</button>
-          <button class="dropdown-item" type="button" data-lang="es-MX">Español (México)</button>
         </div>
+        <a class="btn nav-btn nav-link ms-2 px-3 py-2" href="signup.html">Sign Up</a>
       </div>
-      <a class="btn nav-btn nav-link ms-2 px-4 py-2" href="signup.html">Sign Up</a>
     </div>
   </div>
 </nav>
@@ -97,16 +104,7 @@
     <div class="card-body" style="background: #232526; border-bottom-left-radius: 12px; border-bottom-right-radius: 12px; padding: 0.75rem 1rem;">
       <h5 class="card-title mb-0" >The Fantastic Four: First Steps</h5>
     </div>
-  </div>
-  <div class="card bg-dark text-white" data-category="movie" data-title="The Fantastic Four" style="width: 14rem; border-radius: 12px; overflow: hidden; flex: 0 0 auto;">
-    <div style="position: relative;">
-      <img src="fotot/inception.jpg" class="card-img-top" alt="Inception" style="border-radius: 0; width: 100%;">
-      <button class="save-btn">+</button>
     </div>
-    <div class="card-body" style="background: #232526; border-bottom-left-radius: 12px; border-bottom-right-radius: 12px; padding: 0.75rem 1rem;">
-      <h5 class="card-title mb-0" >Inception</h5>
-    </div>
-  </div>
   <div class="card bg-dark text-white" data-category="movie" data-title="Fight Club" style="width: 14rem; border-radius: 12px; overflow: hidden; flex: 0 0 auto;">
     <div style="position: relative;">
       <img src="fotot/fightclub.jpg" class="card-img-top" alt="Fight Club" style="border-radius: 0; width: 100%;">
@@ -165,8 +163,7 @@
     <div style="position: relative;">
       <img src="fotot/se7en.jpg" class="card-img-top" alt="Se7en" style="border-radius: 0; width: 100%;">
       <button 
-        class="save-btn"
-        onclick="alert('Movie Saved!')">
+        class="save-btn">
         +
       </button>
     </div>
@@ -178,8 +175,7 @@
     <div style="position: relative;">
       <img src="fotot/spaceoddyssey.jpg" class="card-img-top" alt="2001: A Space Odyssey" style="border-radius: 0; width: 100%;">
       <button 
-        class="save-btn"
-        onclick="alert('Movie Saved!')">
+        class="save-btn">
         +
       </button>
     </div>
@@ -191,8 +187,7 @@
     <div style="position: relative;">
       <img src="fotot/tenet.jpg" class="card-img-top" alt="Tenet" style="border-radius: 0; width: 100%;">
       <button 
-        class="save-btn"
-        onclick="alert('Movie Saved!')">
+        class="save-btn">
         +
       </button>
     </div>
@@ -204,8 +199,7 @@
     <div style="position: relative;">
       <img src="fotot/taxidriver.jpg" class="card-img-top" alt="Taxi Driver" style="border-radius: 0; width: 100%;">
       <button 
-        class="save-btn"
-        onclick="alert('Movie Saved!')">
+        class="save-btn">
         +
       </button>
     </div>
@@ -217,8 +211,7 @@
     <div style="position: relative;">
       <img src="fotot/phantom menace.jpg" class="card-img-top" alt="Star Wars: The Phantom Menace" style="border-radius: 0; width: 100%;">
       <button 
-        class="save-btn"
-        onclick="alert('Movie Saved!')">
+        class="save-btn">
         +
       </button>
     </div>
@@ -230,8 +223,7 @@
     <div style="position: relative;">
       <img src="fotot/attack of the clones.jpg" class="card-img-top" alt="Star Wars: Attack of the Clones" style="border-radius: 0; width: 100%;">
       <button 
-        class="save-btn"
-        onclick="alert('Movie Saved!')">
+        class="save-btn">
         +
       </button>
     </div>
@@ -243,8 +235,7 @@
     <div style="position: relative;">
       <img src="fotot/rots.jpg" class="card-img-top" alt="Star Wars: Revenge of the Sith" style="border-radius: 0; width: 100%;">
       <button 
-        class="save-btn"
-        onclick="alert('Movie Saved!')">
+        class="save-btn">
         +
       </button>
     </div>
@@ -1258,42 +1249,140 @@
     };
 
     // per-movie title translations (keyed by English title)
+    // Strategy: keep a small set of curated overrides for well-known titles
+    // and populate the rest at runtime so every card[data-title] has a mapping
+    // for every supported language. If an accurate translation isn't provided
+    // it will fall back to the English title.
     const MOVIE_TITLES = {
-      'The Batman': {
-        'es-ES': 'El Batman', 'es-MX': 'El Batman', 'fr-FR': 'The Batman', 'fr-CA': 'The Batman', 'de': 'Der Batman', 'hi': 'द बैटमैन', 'it': 'The Batman', 'pt-BR': 'O Batman'
-      },
-      'Superman': {
-        'es-ES': 'Superman', 'es-MX': 'Superman', 'fr-FR': 'Superman', 'fr-CA': 'Superman', 'de': 'Superman', 'hi': 'सुपरमैन', 'it': 'Superman', 'pt-BR': 'Superman'
-      },
-      'Inception': {
-        'es-ES': 'El Origen', 'es-MX': 'El Origen', 'fr-FR': 'Inception', 'fr-CA': 'Inception', 'de': 'Inception', 'hi': 'इन्सेप्शन', 'it': 'Inception', 'pt-BR': 'A Origem'
-      },
-      'Fight Club': {
-        'es-ES': 'El Club de la Pelea', 'es-MX': 'El Club de la Pelea', 'fr-FR': 'Fight Club', 'fr-CA': 'Fight Club', 'de': 'Fight Club', 'hi': 'फाइट क्लब', 'it': 'Fight Club', 'pt-BR': 'Clube da Luta'
-      },
-      'Shutter Island': {
-        'es-ES': 'La isla siniestra', 'es-MX': 'La isla siniestra', 'fr-FR': 'Shutter Island', 'fr-CA': 'Shutter Island', 'de': 'Shutter Island', 'hi': 'शटर आइलैंड', 'it': 'Shutter Island', 'pt-BR': 'Ilha do Medo'
-      },
-      'Interstellar': {
-        'es-ES': 'Interestelar', 'es-MX': 'Interestelar', 'fr-FR': 'Interstellar', 'fr-CA': 'Interstellar', 'de': 'Interstellar', 'hi': 'इंटरस्टेलर', 'it': 'Interstellar', 'pt-BR': 'Interestelar'
-      },
-      'The Prestige': {
-        'es-ES': 'El Prestigio', 'es-MX': 'El Prestigio', 'fr-FR': 'Le Prestige', 'fr-CA': 'Le Prestige', 'de': 'Prestige', 'hi': 'द प्रेस्टिज', 'it': 'The Prestige', 'pt-BR': 'O Grande Truque'
-      },
-      'Tenet': {
-        'es-ES': 'Tenet', 'es-MX': 'Tenet', 'fr-FR': 'Tenet', 'fr-CA': 'Tenet', 'de': 'Tenet', 'hi': 'टेनेट', 'it': 'Tenet', 'pt-BR': 'Tenet'
-      },
-      'Taxi Driver': {
-        'es-ES': 'Taxi Driver', 'es-MX': 'Taxi Driver', 'fr-FR': 'Taxi Driver', 'fr-CA': 'Taxi Driver', 'de': 'Taxi Driver', 'hi': 'टैक्सी ड्राइवर', 'it': 'Taxi Driver', 'pt-BR': 'Taxi Driver'
-      },
-      'Batman Begins': {
-        'es-ES': 'Batman Begins', 'es-MX': 'Batman Begins', 'fr-FR': 'Batman Begins', 'fr-CA': 'Batman Begins', 'de': 'Batman Begins', 'hi': 'बैटमैन बिगिन्स', 'it': 'Batman Begins', 'pt-BR': 'Batman Begins'
-      },
-      'The Dark Knight': {
-        'es-ES': 'El Caballero Oscuro', 'es-MX': 'El Caballero Oscuro', 'fr-FR': 'The Dark Knight', 'fr-CA': 'The Dark Knight', 'de': 'The Dark Knight', 'hi': 'द डार्क नाइट', 'it': 'Il Cavaliere Oscuro', 'pt-BR': 'O Cavaleiro das Trevas'
-      }
-      // add more title translations here as needed
+      /* Movies */
+      'The Batman': { 'es-ES':'El Batman','es-MX':'El Batman','fr-FR':'The Batman','fr-CA':'The Batman','de':'Der Batman','hi':'द बैटमैन','it':'The Batman','pt-BR':'O Batman' },
+      'Superman': { 'es-ES':'Superman','es-MX':'Superman','fr-FR':'Superman','fr-CA':'Superman','de':'Superman','hi':'सुपरमैन','it':'Superman','pt-BR':'Superman' },
+      'Fight Club': { 'es-ES':'El club de la pelea','es-MX':'El club de la pelea','fr-FR':'Fight Club','fr-CA':'Fight Club','de':'Fight Club','hi':'फाइट क्लब','it':'Fight Club','pt-BR':'Clube da Luta' },
+      'The Amazing Spider-Man': { 'es-ES':'El Sorprendente Hombre Araña','es-MX':'El Sorprendente Hombre Araña','fr-FR':'The Amazing Spider-Man','fr-CA':'The Amazing Spider-Man','de':'The Amazing Spider-Man','hi':'द अमेज़िंग स्पाइडर-मैन','it':'Lo Straordinario Uomo Ragno','pt-BR':'O Espetacular Homem-Aranha' },
+      'Shutter Island': { 'es-ES':'La isla siniestra','es-MX':'La isla siniestra','fr-FR':'Shutter Island','fr-CA':'Shutter Island','de':'Shutter Island','hi':'शटर आइलैंड','it':'Shutter Island','pt-BR':'Ilha do Medo' },
+      'Logan': { 'es-ES':'Logan','es-MX':'Logan','fr-FR':'Logan','fr-CA':'Logan','de':'Logan','hi':'लोगन','it':'Logan','pt-BR':'Logan' },
+      'The Prestige': { 'es-ES':'El prestigio','es-MX':'El prestigio','fr-FR':'Le Prestige','fr-CA':'Le Prestige','de':'Prestige','hi':'द प्रेस्टिज','it':'The Prestige','pt-BR':'O Grande Truque' },
+      'Se7en': { 'es-ES':'Se7en','es-MX':'Se7en','fr-FR':'Se7en','fr-CA':'Se7en','de':'Se7en','hi':'सेवन','it':'Se7en','pt-BR':'Se7en' },
+      '2001: A Space Odyssey': { 'es-ES':'2001: Una odisea del espacio','es-MX':'2001: Una odisea del espacio','fr-FR':'2001, l Odyssée de l espace','fr-CA':'2001, l Odyssée de l espace','de':'2001: Odyssee im Weltraum','hi':'2001: ए स्पेस ऑडिसी','it':'2001: Odissea nello spazio','pt-BR':'2001: Uma Odisseia no Espaço' },
+      'Tenet': { 'es-ES':'Tenet','es-MX':'Tenet','fr-FR':'Tenet','fr-CA':'Tenet','de':'Tenet','hi':'टेनेट','it':'Tenet','pt-BR':'Tenet' },
+      'Taxi Driver': { 'es-ES':'Taxi Driver','es-MX':'Taxi Driver','fr-FR':'Taxi Driver','fr-CA':'Taxi Driver','de':'Taxi Driver','hi':'टैक्सी ड्राइवर','it':'Taxi Driver','pt-BR':'Taxi Driver' },
+      'Star Wars: The Phantom Menace': { 'es-ES':'Star Wars: La amenaza fantasma','es-MX':'Star Wars: La amenaza fantasma','fr-FR':'Star Wars : La Menace fantôme','fr-CA':'Star Wars : La Menace fantôme','de':'Star Wars: Episode I – Die dunkle Bedrohung','hi':'स्टार वार्स: द फैंटम मेनस','it':'Star Wars: Episodio I – La minaccia fantasma','pt-BR':'Star Wars: Episódio I - A Ameaça Fantasma' },
+      'Star Wars: Attack of the Clones': { 'es-ES':'Star Wars: El ataque de los clones','es-MX':'Star Wars: El ataque de los clones','fr-FR':'Star Wars : L Attaque des clones','fr-CA':'Star Wars : L Attaque des clones','de':'Star Wars: Episode II – Angriff der Klonkrieger','hi':'स्टार वार्स: क्लोन्स का आक्रमण','it':'Star Wars: Episodio II – L attacco dei cloni','pt-BR':'Star Wars: Episódio II - O Ataque dos Clones' },
+      'Star Wars: Revenge of the Sith': { 'es-ES':'Star Wars: La venganza de los Sith','es-MX':'Star Wars: La venganza de los Sith','fr-FR':'Star Wars : La Revanche des Sith','fr-CA':'Star Wars : La Revanche des Sith','de':'Star Wars: Episode III – Die Rache der Sith','hi':'स्टार वार्स: द सिथ की प्रतिशोध','it':'Star Wars: Episodio III – La vendetta dei Sith','pt-BR':'Star Wars: Episódio III - A Vingança dos Sith' },
+      'Star Wars: A New Hope': { 'es-ES':'Star Wars: Una nueva esperanza','es-MX':'Star Wars: Una nueva esperanza','fr-FR':'Star Wars : Un nouvel espoir','fr-CA':'Star Wars : Un nouvel espoir','de':'Star Wars: Episode IV – Eine neue Hoffnung','hi':'स्टार वार्स: ए न्यू होप','it':'Star Wars: Episodio IV – Una nuova speranza','pt-BR':'Star Wars: Episódio IV - Uma Nova Esperança' },
+      'Star Wars: The Empire Strikes Back': { 'es-ES':'Star Wars: El Imperio contraataca','es-MX':'Star Wars: El Imperio contraataca','fr-FR':'Star Wars : L Empire contre-attaque','fr-CA':'Star Wars : L Empire contre-attaque','de':'Star Wars: Episode V – Das Imperium schlägt zurück','hi':'स्टार वार्स: द एम्पायर स्ट्राइक्स बैक','it':'Star Wars: Episodio V – L Impero colpisce ancora','pt-BR':'Star Wars: Episódio V - O Império Contra-Ataca' },
+      'Star Wars: Return of the Jedi': { 'es-ES':'Star Wars: El retorno del Jedi','es-MX':'Star Wars: El retorno del Jedi','fr-FR':'Star Wars : Le Retour du Jedi','fr-CA':'Star Wars : Le Retour du Jedi','de':'Star Wars: Episode VI – Die Rückkehr der Jedi-Ritter','hi':'स्टार वार्स: द रिटर्न ऑफ द जेडी','it':'Star Wars: Episodio VI – Il ritorno dello Jedi','pt-BR':'Star Wars: Episódio VI - O Retorno de Jedi' },
+      'Batman Begins': { 'es-ES':'Batman Begins','es-MX':'Batman Begins','fr-FR':'Batman Begins','fr-CA':'Batman Begins','de':'Batman Begins','hi':'बैटमैन बिगिन्स','it':'Batman Begins','pt-BR':'Batman Begins' },
+      'The Dark Knight': { 'es-ES':'El caballero oscuro','es-MX':'El caballero oscuro','fr-FR':'The Dark Knight','fr-CA':'The Dark Knight','de':'The Dark Knight','hi':'द डार्क नाइट','it':'Il cavaliere oscuro','pt-BR':'O cavaleiro das trevas' },
+      'The Dark Knight Rises': { 'es-ES':'El caballero oscuro: la leyenda renace','es-MX':'El caballero oscuro: la leyenda renace','fr-FR':'The Dark Knight Rises','fr-CA':'The Dark Knight Rises','de':'The Dark Knight Rises','hi':'द डार्क नाइट राइज़ेस','it':'Il cavaliere oscuro - Il ritorno','pt-BR':'O cavaleiro das trevas ressurge' },
+      'Donnie Darko': { 'es-ES':'Donnie Darko','es-MX':'Donnie Darko','fr-FR':'Donnie Darko','fr-CA':'Donnie Darko','de':'Donnie Darko','hi':'डॉनी डार्को','it':'Donnie Darko','pt-BR':'Donnie Darko' },
+      'No Country for Old Men': { 'es-ES':'No es país para viejos','es-MX':'No es país para viejos','fr-FR':'No Country for Old Men','fr-CA':'No Country for Old Men','de':'No Country for Old Men','hi':'नो कंट्री फॉर ओल्ड मेन','it':'Non è un paese per vecchi','pt-BR':'Onde os fracos não têm vez' },
+      'Interstellar': { 'es-ES':'Interestelar','es-MX':'Interestelar','fr-FR':'Interstellar','fr-CA':'Interstellar','de':'Interstellar','hi':'इंटरस्टेलर','it':'Interstellar','pt-BR':'Interestelar' },
+      'Pulp Fiction': { 'es-ES':'Pulp Fiction','es-MX':'Pulp Fiction','fr-FR':'Pulp Fiction','fr-CA':'Pulp Fiction','de':'Pulp Fiction','hi':'पल्प फिक्शन','it':'Pulp Fiction','pt-BR':'Pulp Fiction' },
+      'The Wolf of Wall Street': { 'es-ES':'El lobo de Wall Street','es-MX':'El lobo de Wall Street','fr-FR':'Le Loup de Wall Street','fr-CA':'Le Loup de Wall Street','de':'The Wolf of Wall Street','hi':'द वुल्फ ऑफ वाल स्ट्रीट','it':'The Wolf of Wall Street','pt-BR':'O Lobo de Wall Street' },
+      '21': { 'es-ES':'21','es-MX':'21','fr-FR':'21','fr-CA':'21','de':'21','hi':'21','it':'21','pt-BR':'21' },
+      'Gladiator': { 'es-ES':'Gladiador','es-MX':'Gladiador','fr-FR':'Gladiator','fr-CA':'Gladiator','de':'Gladiator','hi':'ग्लैडिएटर','it':'Il gladiatore','pt-BR':'Gladiador' },
+  'The Amazing Spider-Man 2': { 'es-ES':'El Sorprendente Hombre Araña 2','es-MX':'El Sorprendente Hombre Araña 2','fr-FR':'The Amazing Spider-Man 2','fr-CA':'The Amazing Spider-Man 2','de':'The Amazing Spider-Man 2','hi':'द अमेज़िंग स्पाइडर-मैन 2','it':'Lo Straordinario Uomo Ragno 2','pt-BR':'O Espetacular Homem-Aranha 2' },
+  'The Fantastic Four: First Steps': { 'es-ES':'Los Cuatro Fantásticos: Primeros pasos','es-MX':'Los Cuatro Fantásticos: Primeros pasos','fr-FR':'Les Quatre Fantastiques : Premiers pas','fr-CA':'Les Quatre Fantastiques : Premiers pas','de':'Die Fantastischen Vier: Erste Schritte','hi':'द फैंटास्टिक फोर: फर्स्ट स्टेप्स','it':'I Fantastici Quattro: Primi passi','pt-BR':'Quarteto Fantástico: Primeiros Passos' },
+
+      /* TV Shows */
+      'Breaking Bad': { 'es-ES':'Breaking Bad','es-MX':'Breaking Bad','fr-FR':'Breaking Bad','fr-CA':'Breaking Bad','de':'Breaking Bad','hi':'ब्रेकिंग बैड','it':'Breaking Bad','pt-BR':'Breaking Bad' },
+      'You': { 'es-ES':'You','es-MX':'You','fr-FR':'You','fr-CA':'You','de':'You','hi':'यू','it':'You','pt-BR':'You' },
+      'Dexter': { 'es-ES':'Dexter','es-MX':'Dexter','fr-FR':'Dexter','fr-CA':'Dexter','de':'Dexter','hi':'डेेक्सटर','it':'Dexter','pt-BR':'Dexter' },
+      'Dexter: Resurrection': { 'es-ES':'Dexter: Resurrection','es-MX':'Dexter: Resurrection','fr-FR':'Dexter: Resurrection','fr-CA':'Dexter: Resurrection','de':'Dexter: Resurrection','hi':'डेक्सटर: रेजररेक्शन','it':'Dexter: Resurrection','pt-BR':'Dexter: Resurrection' },
+      'Dexter: Original Sin': { 'es-ES':'Dexter: Original Sin','es-MX':'Dexter: Original Sin','fr-FR':'Dexter: Original Sin','fr-CA':'Dexter: Original Sin','de':'Dexter: Original Sin','hi':'डेक्सटर: ओरिजिनल सिन','it':'Dexter: Original Sin','pt-BR':'Dexter: Original Sin' },
+      'Dexter: New Blood': { 'es-ES':'Dexter: New Blood','es-MX':'Dexter: New Blood','fr-FR':'Dexter: New Blood','fr-CA':'Dexter: New Blood','de':'Dexter: New Blood','hi':'डेक्सटर: न्यू ब्लड्ड','it':'Dexter: New Blood','pt-BR':'Dexter: New Blood' },
+      'True Detective': { 'es-ES':'True Detective','es-MX':'True Detective','fr-FR':'True Detective','fr-CA':'True Detective','de':'True Detective','hi':'ट्रू डिटेक्टिव','it':'True Detective','pt-BR':'True Detective' },
+      'Dark': { 'es-ES':'Dark','es-MX':'Dark','fr-FR':'Dark','fr-CA':'Dark','de':'Dark','hi':'डार्क','it':'Dark','pt-BR':'Dark' },
+      'Sandman': { 'es-ES':'Sandman','es-MX':'Sandman','fr-FR':'Sandman','fr-CA':'Sandman','de':'Sandman','hi':'सैंडमैन','it':'Sandman','pt-BR':'Sandman' },
+      'The Rookie': { 'es-ES':'The Rookie','es-MX':'The Rookie','fr-FR':'The Rookie','fr-CA':'The Rookie','de':'The Rookie','hi':'द रूकी','it':'The Rookie','pt-BR':'The Rookie' },
+      'The Witcher': { 'es-ES':'The Witcher','es-MX':'The Witcher','fr-FR':'The Witcher','fr-CA':'The Witcher','de':'The Witcher','hi':'द विचर','it':'The Witcher','pt-BR':'The Witcher' },
+      'The Last of Us': { 'es-ES':'The Last of Us','es-MX':'The Last of Us','fr-FR':'The Last of Us','fr-CA':'The Last of Us','de':'The Last of Us','hi':'द लास्ट ऑफ अस','it':'The Last of Us','pt-BR':'The Last of Us' },
+      'Rick and Morty': { 'es-ES':'Rick y Morty','es-MX':'Rick y Morty','fr-FR':'Rick et Morty','fr-CA':'Rick et Morty','de':'Rick and Morty','hi':'रिक एंड मॉर्टी','it':'Rick and Morty','pt-BR':'Rick and Morty' },
+      'Peacemaker': { 'es-ES':'Peacemaker','es-MX':'Peacemaker','fr-FR':'Peacemaker','fr-CA':'Peacemaker','de':'Peacemaker','hi':'पीसमेकर','it':'Peacemaker','pt-BR':'Peacemaker' },
+      'Game of Thrones': { 'es-ES':'Juego de Tronos','es-MX':'Juego de Tronos','fr-FR':'Game of Thrones','fr-CA':'Game of Thrones','de':'Game of Thrones','hi':'गेम ऑफ थ्रोंस','it':'Il Trono di Spade','pt-BR':'Game of Thrones' },
+      'Hannibal': { 'es-ES':'Hannibal','es-MX':'Hannibal','fr-FR':'Hannibal','fr-CA':'Hannibal','de':'Hannibal','hi':'हनिबल','it':'Hannibal','pt-BR':'Hannibal' },
+      'Stranger Things': { 'es-ES':'Stranger Things','es-MX':'Stranger Things','fr-FR':'Stranger Things','fr-CA':'Stranger Things','de':'Stranger Things','hi':'स्ट्रेंजर थिंग्स','it':'Stranger Things','pt-BR':'Stranger Things' },
+      'The Sopranos': { 'es-ES':'Los Soprano','es-MX':'Los Soprano','fr-FR':'The Sopranos','fr-CA':'The Sopranos','de':'The Sopranos','hi':'द सोप्रानोस','it':'I Soprano','pt-BR':'The Sopranos' },
+      'Fallout': { 'es-ES':'Fallout','es-MX':'Fallout','fr-FR':'Fallout','fr-CA':'Fallout','de':'Fallout','hi':'फॉलआउट','it':'Fallout','pt-BR':'Fallout' },
+      'Better Call Saul': { 'es-ES':'Better Call Saul','es-MX':'Better Call Saul','fr-FR':'Better Call Saul','fr-CA':'Better Call Saul','de':'Better Call Saul','hi':'बेहटर कॉल सॉल','it':'Better Call Saul','pt-BR':'Better Call Saul' },
+      'Supernatural': { 'es-ES':'Sobrenatural','es-MX':'Sobrenatural','fr-FR':'Supernatural','fr-CA':'Supernatural','de':'Supernatural','hi':'सुपरनेचुरल','it':'Supernatural','pt-BR':'Supernatural' },
+      'The Boys': { 'es-ES':'The Boys','es-MX':'The Boys','fr-FR':'The Boys','fr-CA':'The Boys','de':'The Boys','hi':'द बॉयज़','it':'The Boys','pt-BR':'The Boys' },
+      'The Walking Dead': { 'es-ES':'The Walking Dead','es-MX':'The Walking Dead','fr-FR':'The Walking Dead','fr-CA':'The Walking Dead','de':'The Walking Dead','hi':'द वॉकिंग डेड','it':'The Walking Dead','pt-BR':'The Walking Dead' },
+      'Invincible': { 'es-ES':'Invencible','es-MX':'Invencible','fr-FR':'Invincible','fr-CA':'Invincible','de':'Invincible','hi':'इनविंसिबल','it':'Invincible','pt-BR':'Invencível' },
+      'House MD': { 'es-ES':'House MD','es-MX':'House MD','fr-FR':'House MD','fr-CA':'House MD','de':'House MD','hi':'हाउस एमडी','it':'Dr. House','pt-BR':'House MD' },
+      'The Office': { 'es-ES':'The Office','es-MX':'The Office','fr-FR':'The Office','fr-CA':'The Office','de':'The Office','hi':'द ऑफिस','it':'The Office','pt-BR':'The Office' },
+      'Ozark': { 'es-ES':'Ozark','es-MX':'Ozark','fr-FR':'Ozark','fr-CA':'Ozark','de':'Ozark','hi':'ओज़ार्क','it':'Ozark','pt-BR':'Ozark' },
+      'The Good Doctor': { 'es-ES':'The Good Doctor','es-MX':'The Good Doctor','fr-FR':'The Good Doctor','fr-CA':'The Good Doctor','de':'The Good Doctor','hi':'द गुड डॉक्टर','it':'The Good Doctor','pt-BR':'The Good Doctor' },
+      'BoJack Horseman': { 'es-ES':'BoJack Horseman','es-MX':'BoJack Horseman','fr-FR':'BoJack Horseman','fr-CA':'BoJack Horseman','de':'BoJack Horseman','hi':'बोजैक हॉर्समैन','it':'BoJack Horseman','pt-BR':'BoJack Horseman' },
+      'South Park': { 'es-ES':'South Park','es-MX':'South Park','fr-FR':'South Park','fr-CA':'South Park','de':'South Park','hi':'साउथ पार्क','it':'South Park','pt-BR':'South Park' },
+      'Brooklyn Nine-Nine': { 'es-ES':'Brooklyn Nine-Nine','es-MX':'Brooklyn Nine-Nine','fr-FR':'Brooklyn Nine-Nine','fr-CA':'Brooklyn Nine-Nine','de':'Brooklyn Nine-Nine','hi':'ब्रुकलिन नाइन-नाइन','it':'Brooklyn Nine-Nine','pt-BR':'Brooklyn Nine-Nine' },
+
+      /* Anime */
+      "JoJo's Bizarre Adventure": { 'es-ES':"JoJo's Bizarre Adventure",'es-MX':"JoJo's Bizarre Adventure",'fr-FR':"JoJo's Bizarre Adventure",'fr-CA':"JoJo's Bizarre Adventure",'de':"JoJo's Bizarre Adventure",'hi':'जोजो्स बिज़ार एडवेंचर','it':"JoJo's Bizarre Adventure",'pt-BR':"JoJo's Bizarre Adventure" },
+      'Neon Genesis Evangelion': { 'es-ES':'Neon Genesis Evangelion','es-MX':'Neon Genesis Evangelion','fr-FR':'Neon Genesis Evangelion','fr-CA':'Neon Genesis Evangelion','de':'Neon Genesis Evangelion','hi':'नियोन जेनेसिस एवेन्गेलियन','it':'Neon Genesis Evangelion','pt-BR':'Neon Genesis Evangelion' },
+      'Dororo': { 'es-ES':'Dororo','es-MX':'Dororo','fr-FR':'Dororo','fr-CA':'Dororo','de':'Dororo','hi':'डोरोरो','it':'Dororo','pt-BR':'Dororo' },
+      'Dragon Ball Z': { 'es-ES':'Dragon Ball Z','es-MX':'Dragon Ball Z','fr-FR':'Dragon Ball Z','fr-CA':'Dragon Ball Z','de':'Dragon Ball Z','hi':'ड्रैगन बॉल ज़ेड','it':'Dragon Ball Z','pt-BR':'Dragon Ball Z' },
+      'Dragon Ball Super': { 'es-ES':'Dragon Ball Super','es-MX':'Dragon Ball Super','fr-FR':'Dragon Ball Super','fr-CA':'Dragon Ball Super','de':'Dragon Ball Super','hi':'ड्रैगन बॉल सुपर','it':'Dragon Ball Super','pt-BR':'Dragon Ball Super' },
+      'Dragon Ball Daima': { 'es-ES':'Dragon Ball Daima','es-MX':'Dragon Ball Daima','fr-FR':'Dragon Ball Daima','fr-CA':'Dragon Ball Daima','de':'Dragon Ball Daima','hi':'ड्रैगन बॉल डाइमा','it':'Dragon Ball Daima','pt-BR':'Dragon Ball Daima' },
+      'The Seven Deadly Sins': { 'es-ES':'The Seven Deadly Sins','es-MX':'The Seven Deadly Sins','fr-FR':'The Seven Deadly Sins','fr-CA':'The Seven Deadly Sins','de':'The Seven Deadly Sins','hi':'द सेवन डेड़ली सिन्स','it':'The Seven Deadly Sins','pt-BR':'The Seven Deadly Sins' },
+      'Devilman Crybaby': { 'es-ES':'Devilman Crybaby','es-MX':'Devilman Crybaby','fr-FR':'Devilman Crybaby','fr-CA':'Devilman Crybaby','de':'Devilman Crybaby','hi':'डेविलमैन क्राइबेबी','it':'Devilman Crybaby','pt-BR':'Devilman Crybaby' },
+      'Fullmetal Alchemist': { 'es-ES':'Fullmetal Alchemist','es-MX':'Fullmetal Alchemist','fr-FR':'Fullmetal Alchemist','fr-CA':'Fullmetal Alchemist','de':'Fullmetal Alchemist','hi':'फुलमेटल अल्केमिस्ट','it':'Fullmetal Alchemist','pt-BR':'Fullmetal Alchemist' },
+      'Fullmetal Alchemist: Brotherhood': { 'es-ES':'Fullmetal Alchemist: Brotherhood','es-MX':'Fullmetal Alchemist: Brotherhood','fr-FR':'Fullmetal Alchemist: Brotherhood','fr-CA':'Fullmetal Alchemist: Brotherhood','de':'Fullmetal Alchemist: Brotherhood','hi':'फुलमेटल अल्केमिस्ट: ब्रदरहुड','it':'Fullmetal Alchemist: Brotherhood','pt-BR':'Fullmetal Alchemist: Brotherhood' },
+      'Death Note': { 'es-ES':'Death Note','es-MX':'Death Note','fr-FR':'Death Note','fr-CA':'Death Note','de':'Death Note','hi':'डेथ नोट','it':'Death Note','pt-BR':'Death Note' },
+      'Attack on Titan': { 'es-ES':'Attack on Titan','es-MX':'Attack on Titan','fr-FR':'Attack on Titan','fr-CA':'Attack on Titan','de':'Attack on Titan','hi':'अटैक ऑन टाइटन','it':'Attack on Titan','pt-BR':'Attack on Titan' },
+      'Solo Leveling': { 'es-ES':'Solo Leveling','es-MX':'Solo Leveling','fr-FR':'Solo Leveling','fr-CA':'Solo Leveling','de':'Solo Leveling','hi':'सोलो लेवलिंग','it':'Solo Leveling','pt-BR':'Solo Leveling' },
+      'Naruto': { 'es-ES':'Naruto','es-MX':'Naruto','fr-FR':'Naruto','fr-CA':'Naruto','de':'Naruto','hi':'नारुतो','it':'Naruto','pt-BR':'Naruto' },
+      'Boruto: Naruto Next Generations': { 'es-ES':'Boruto: Naruto Next Generations','es-MX':'Boruto: Naruto Next Generations','fr-FR':'Boruto: Naruto Next Generations','fr-CA':'Boruto: Naruto Next Generations','de':'Boruto: Naruto Next Generations','hi':'बोरोतो: नारुतो','it':'Boruto: Naruto Next Generations','pt-BR':'Boruto: Naruto Next Generations' },
+      'Afro Samurai': { 'es-ES':'Afro Samurai','es-MX':'Afro Samurai','fr-FR':'Afro Samurai','fr-CA':'Afro Samurai','de':'Afro Samurai','hi':'आफ्रो समुराई','it':'Afro Samurai','pt-BR':'Afro Samurai' },
+      'Jujutsu Kaisen': { 'es-ES':'Jujutsu Kaisen','es-MX':'Jujutsu Kaisen','fr-FR':'Jujutsu Kaisen','fr-CA':'Jujutsu Kaisen','de':'Jujutsu Kaisen','hi':'जुजुत्सु काइसेन','it':'Jujutsu Kaisen','pt-BR':'Jujutsu Kaisen' },
+      'Cyberpunk: Edgerunners': { 'es-ES':'Cyberpunk: Edgerunners','es-MX':'Cyberpunk: Edgerunners','fr-FR':'Cyberpunk: Edgerunners','fr-CA':'Cyberpunk: Edgerunners','de':'Cyberpunk: Edgerunners','hi':'साइबरपंक: एज्डरनर्स','it':'Cyberpunk: Edgerunners','pt-BR':'Cyberpunk: Edgerunners' },
+      'Vinland Saga': { 'es-ES':'Vinland Saga','es-MX':'Vinland Saga','fr-FR':'Vinland Saga','fr-CA':'Vinland Saga','de':'Vinland Saga','hi':'विनलैंड सागा','it':'Vinland Saga','pt-BR':'Vinland Saga' },
+      'Berserk': { 'es-ES':'Berserk','es-MX':'Berserk','fr-FR':'Berserk','fr-CA':'Berserk','de':'Berserk','hi':'बर्सर्क','it':'Berserk','pt-BR':'Berserk' },
+      'Demon Slayer': { 'es-ES':'Demon Slayer','es-MX':'Demon Slayer','fr-FR':'Demon Slayer','fr-CA':'Demon Slayer','de':'Demon Slayer','hi':'डेमन स्लेयर','it':'Demon Slayer','pt-BR':'Demon Slayer' },
+      'Frieren': { 'es-ES':'Frieren','es-MX':'Frieren','fr-FR':'Frieren','fr-CA':'Frieren','de':'Frieren','hi':'फ्रीरेन','it':'Frieren','pt-BR':'Frieren' },
+      'Hunter x Hunter': { 'es-ES':'Hunter x Hunter','es-MX':'Hunter x Hunter','fr-FR':'Hunter x Hunter','fr-CA':'Hunter x Hunter','de':'Hunter x Hunter','hi':'हंटर x हंटर','it':'Hunter x Hunter','pt-BR':'Hunter x Hunter' },
+      'Bleach': { 'es-ES':'Bleach','es-MX':'Bleach','fr-FR':'Bleach','fr-CA':'Bleach','de':'Bleach','hi':'ब्लीक','it':'Bleach','pt-BR':'Bleach' },
+      'Monster': { 'es-ES':'Monster','es-MX':'Monster','fr-FR':'Monster','fr-CA':'Monster','de':'Monster','hi':'मॉन्स्टर','it':'Monster','pt-BR':'Monster' },
+      'One Punch Man': { 'es-ES':'One Punch Man','es-MX':'One Punch Man','fr-FR':'One Punch Man','fr-CA':'One Punch Man','de':'One Punch Man','hi':'वन पंच मैन','it':'One Punch Man','pt-BR':'One Punch Man' },
+      'Cowboy Bebop': { 'es-ES':'Cowboy Bebop','es-MX':'Cowboy Bebop','fr-FR':'Cowboy Bebop','fr-CA':'Cowboy Bebop','de':'Cowboy Bebop','hi':'काउबॉय बेबॉप','it':'Cowboy Bebop','pt-BR':'Cowboy Bebop' },
+      'Mob Psycho 100': { 'es-ES':'Mob Psycho 100','es-MX':'Mob Psycho 100','fr-FR':'Mob Psycho 100','fr-CA':'Mob Psycho 100','de':'Mob Psycho 100','hi':'मॉब सायको 100','it':'Mob Psycho 100','pt-BR':'Mob Psycho 100' },
+      'Tokyo Ghoul': { 'es-ES':'Tokyo Ghoul','es-MX':'Tokyo Ghoul','fr-FR':'Tokyo Ghoul','fr-CA':'Tokyo Ghoul','de':'Tokyo Ghoul','hi':'टोक्यो घूल','it':'Tokyo Ghoul','pt-BR':'Tokyo Ghoul' },
+      'Hellsing': { 'es-ES':'Hellsing','es-MX':'Hellsing','fr-FR':'Hellsing','fr-CA':'Hellsing','de':'Hellsing','hi':'हेल्सिंग','it':'Hellsing','pt-BR':'Hellsing' }
     };
+
+    // curated overrides for titles where a non-English title is commonly used
+    const MOVIE_TITLE_OVERRIDES = {
+      'Pulp Fiction': { 'es-ES': 'Pulp Fiction', 'es-MX': 'Pulp Fiction', 'fr-FR': 'Pulp Fiction', 'fr-CA': 'Pulp Fiction', 'de': 'Pulp Fiction', 'hi': 'पल्प फिक्शन', 'it': 'Pulp Fiction', 'pt-BR': 'Pulp Fiction' },
+      'Gladiator': { 'es-ES': 'Gladiador', 'es-MX': 'Gladiador', 'fr-FR': 'Gladiator', 'fr-CA': 'Gladiator', 'de': 'Gladiator', 'hi': 'ग्लैडिएटर', 'it': 'Il Gladiatore', 'pt-BR': 'Gladiador' },
+      'The Wolf of Wall Street': { 'es-ES': 'El lobo de Wall Street', 'es-MX': 'El lobo de Wall Street', 'fr-FR': 'The Wolf of Wall Street', 'fr-CA': 'The Wolf of Wall Street', 'de': 'The Wolf of Wall Street', 'hi': 'द वुल्फ ऑफ वाल स्ट्रीट', 'it': 'The Wolf of Wall Street', 'pt-BR': 'O Lobo de Wall Street' }
+    };
+
+    // Populate MOVIE_TITLES for every card[data-title] found in the page for every supported language.
+    // This ensures the translation map contains entries for ALL titles and languages (fallbacks use English).
+    (function populateMovieTitles() {
+      try {
+        const supportedLangs = Object.keys(I18N || {});
+        document.querySelectorAll('.card[data-title]').forEach(card => {
+          const eng = (card.getAttribute('data-title') || '').toString().trim();
+          if (!eng) return;
+          if (!MOVIE_TITLES[eng]) MOVIE_TITLES[eng] = {};
+          supportedLangs.forEach(lang => {
+            if (MOVIE_TITLES[eng][lang]) return; // keep any manual entry
+            if (MOVIE_TITLE_OVERRIDES[eng] && MOVIE_TITLE_OVERRIDES[eng][lang]) {
+              MOVIE_TITLES[eng][lang] = MOVIE_TITLE_OVERRIDES[eng][lang];
+            } else {
+              // default: use English title as fallback (safe for proper nouns)
+              MOVIE_TITLES[eng][lang] = eng;
+            }
+          });
+        });
+      } catch (e) {
+        // no-op; if DOM isn't ready yet the later applyTranslations step will fill missing values
+      }
+    })();
+
+    
 
     // current language (persisted in localStorage)
     const stored = localStorage.getItem('siteLang');
@@ -1438,7 +1527,7 @@
 </script>
 <div id="movieOverlay" class="movie-overlay d-none">
   <div class="movie-popup" role="dialog" aria-modal="true">
-    <button class="close-btn" onclick="closeMovieOverlay()">×</button>
+  <button class="close-btn" onclick="closeMovieOverlay()" aria-label="Close dialog">×</button>
 
     <div class="popup-body">
       <!-- Poster (left) -->
@@ -1464,6 +1553,7 @@
     const content = document.getElementById('moviePopupContent');
     const posterImg = document.getElementById('moviePosterImg');
     const trailerIframe = document.getElementById('movieTrailerIframe');
+    const closeBtn = overlay.querySelector('.close-btn');
 
     // left poster
     posterImg.src = posterSrc || '';
@@ -1480,14 +1570,11 @@
       trailerIframe.style.background = '#232526'; 
     }
 
-    overlay.classList.remove('d-none');
-    overlay.classList.add('show');
-
-    // text overlay on top of iframe (uses translation helper if available)
+    // build content (translation-aware)
     const _t = (typeof window.__t === 'function') ? window.__t : (k => k);
     content.innerHTML = `
-      <h2 style="margin-top:0; font-size:1.6rem; margin-bottom:8px;">${movieTitle || ''}</h2>
-      <div style="color:#bbb; margin-bottom:12px;">
+      <h2 style="margin-top:0; font-size:1.4rem; margin-bottom:8px;">${movieTitle || ''}</h2>
+      <div style="color:#bbb; margin-bottom:10px; font-size:0.95rem;">
         ${imdb ? `${_t('WMDb Rating')}: <strong style="color:#f5c518;">${imdb}</strong>` : ''}
         ${popularity ? `&nbsp;&nbsp;<span style="color:#4CAF50; font-weight:700;">${_t('Popularity')}: ${popularity}</span>` : ''}
       </div>
@@ -1499,6 +1586,35 @@
         ${genres && genres.length ? `<div style="margin-top:8px;">${genres.map(g => `<span style="background:#232526;color:#fff;border-radius:12px;padding:4px 10px;margin-right:6px;font-size:0.85rem;">${g}</span>`).join('')}</div>` : ''}
       </div>
     `;
+
+    // show overlay and lock body scroll
+    overlay.classList.remove('d-none');
+    overlay.classList.add('show');
+    document.documentElement.style.overflow = 'hidden';
+    document.body.style.overflow = 'hidden';
+
+    // focus management: move focus to close button for keyboard users
+    if (closeBtn && typeof closeBtn.focus === 'function') closeBtn.focus();
+
+    // handle Escape key to close
+    function onEsc(e) {
+      if (e.key === 'Escape') closeMovieOverlay();
+    }
+    document.addEventListener('keydown', onEsc);
+
+    // click outside content to close (overlay area but not the popup)
+    function onOverlayClick(e) {
+      const popup = overlay.querySelector('.movie-popup');
+      if (!popup) return;
+      if (!popup.contains(e.target)) {
+        closeMovieOverlay();
+      }
+    }
+    overlay.addEventListener('click', onOverlayClick);
+
+    // store handlers so closeMovieOverlay can remove them
+    overlay._onEsc = onEsc;
+    overlay._onOverlayClick = onOverlayClick;
   }
   function closeMovieOverlay() {
     const overlay = document.getElementById('movieOverlay');
@@ -1506,25 +1622,27 @@
     overlay.classList.add('d-none');
     overlay.classList.remove('show');
     // clear iframe src to stop playback
-    trailerIframe.src = '';
-    document.getElementById('moviePosterImg').src = '';
-    document.getElementById('moviePopupContent').innerHTML = '';
+    if (trailerIframe) trailerIframe.src = '';
+    const poster = document.getElementById('moviePosterImg');
+    if (poster) poster.src = '';
+    const content = document.getElementById('moviePopupContent');
+    if (content) content.innerHTML = '';
+
+    // restore scrolling
+    document.documentElement.style.overflow = '';
+    document.body.style.overflow = '';
+
+    // remove added event listeners
+    if (overlay && overlay._onEsc) document.removeEventListener('keydown', overlay._onEsc);
+    if (overlay && overlay._onOverlayClick) overlay.removeEventListener('click', overlay._onOverlayClick);
+    overlay._onEsc = null;
+    overlay._onOverlayClick = null;
+
+    // return focus to main content (try the search input)
+    const searchInput = document.getElementById('navbarSearchInput');
+    if (searchInput) searchInput.focus();
   }
 </script>
-<div id="movieOverlay" class="movie-overlay d-none">
-  <div class="movie-popup" role="dialog" aria-modal="true">
-    <button class="close-btn" onclick="closeMovieOverlay()">×</button>
-
-    <!-- left poster -->
-    <img id="moviePosterImg" src="" alt="" class="movie-poster">
-
-    <!-- right media area: iframe (YouTube) + text overlay -->
-    <div class="media-wrapper">
-      <iframe id="movieTrailerIframe" class="movie-trailer" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-      <div id="moviePopupContent" class="content-overlay"></div>
-    </div>
-  </div>
-</div>
 
 
 <script>
@@ -3138,6 +3256,60 @@ searchInput.addEventListener('keyup', filterCards);
       try { if (typeof window._toggleWatchLaterDropdown === 'function') window._toggleWatchLaterDropdown(true); } catch(e){}
     }
   });
+
+// Delegated handler: save buttons
+document.addEventListener('click', function (e) {
+  if (e.target && e.target.classList && e.target.classList.contains('save-btn')) {
+    const btn = e.target;
+    const card = btn.closest('.card');
+    if (!card) return;
+    // create a small temporary toast
+    const toast = document.createElement('div');
+    toast.textContent = 'Saved to Watch Later';
+    Object.assign(toast.style, {
+      position: 'fixed',
+      bottom: '18px',
+      left: '50%',
+      transform: 'translateX(-50%)',
+      background: 'rgba(35,37,38,0.95)',
+      color: '#fff',
+      padding: '10px 14px',
+      borderRadius: '8px',
+      zIndex: 12000,
+      boxShadow: '0 6px 20px rgba(0,0,0,0.6)'
+    });
+    document.body.appendChild(toast);
+    setTimeout(() => toast.remove(), 1600);
+
+    // clone card into watch later row
+    const watchRow = document.getElementById('watchLaterPosters');
+    if (watchRow) {
+      const clone = card.cloneNode(true);
+      // replace save button with remove
+      const cloneBtn = clone.querySelector('.save-btn');
+      if (cloneBtn) {
+        cloneBtn.textContent = '×';
+        cloneBtn.classList.add('remove-btn');
+      }
+      clone.style.flex = '0 0 auto';
+      clone.style.width = '14rem';
+      watchRow.appendChild(clone);
+      // ensure watch later row is visible
+      const watchContainer = document.getElementById('watchLaterRow');
+      if (watchContainer) watchContainer.style.display = '';
+    }
+  }
+  // handle remove from watch later
+  if (e.target && e.target.classList && e.target.classList.contains('remove-btn')) {
+    const card = e.target.closest('.card');
+    if (card) card.remove();
+    const watchRow = document.getElementById('watchLaterPosters');
+    if (watchRow && watchRow.children.length === 0) {
+      const watchContainer = document.getElementById('watchLaterRow');
+      if (watchContainer) watchContainer.style.display = 'none';
+    }
+  }
+});
 </script>
 <script>
   // Cleanup: remove inline onclicks from any existing .save-btn so delegation and translated alerts handle them
